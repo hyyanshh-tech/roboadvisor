@@ -1,0 +1,6 @@
+{
+  "name": "AI Analytics Advisor",
+  "description": "AI-Powered Data Analytics Advisor that profiles uploaded CSV and Excel datasets, identifies analytical objectives, dynamically ranks machine learning algorithms, and translates findings into business decision intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
